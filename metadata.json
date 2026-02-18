@@ -1,0 +1,7 @@
+{
+  "name": "PosterFest AI",
+  "description": "Professional AI-powered poster generator for events, programs, and Lunar New Year (Tết) celebrations with advanced face and style synchronization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
